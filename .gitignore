@@ -1,0 +1,7 @@
+# Fichiers de configuration
+.env
+.env.*
+
+# Documentation
+README.md
+
